@@ -2,7 +2,7 @@
 
 土豆姐（Lauren Tan，网名 poteto）工作法的单文件压缩版。原文取自 https://github.com/cursor/plugins/tree/main/pstack ，MIT 协议。
 
-原仓库 60 个技能、22 个 playbook、22 条原则，本地装完占 160 KB 左右。本仓库压成三个文件，其中最小的一个 1 KB，能直接贴进任何对话框。
+原仓库 60 个技能、22 个 playbook、24 条原则，本地装完占 160 KB 左右。本仓库按压缩程度给了五个档，最小的一个 1 KB，能直接贴进任何对话框。
 
 ## 为什么有这个
 
